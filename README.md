@@ -152,12 +152,10 @@ Los ficheros `results/*.csv` siguen el formato de entrega del enunciado (cabecer
 `Nombre;Apellidos;DNI;Metaheurística` y una línea `instancia;valor;tiempo (s);solución` por
 instancia). Los ficheros `Comparacion.xlsx` (con otras instancias, las de evaluación) y `Comparacion-defensa.xlsx` (con las instancias incluidas en el repositorio) de la plantilla se conservan sin rellenar.
 
-## Uso de inteligencia artificial
-
-El código, las pruebas añadidas y este README se han desarrollado con ayuda de un asistente de
-inteligencia artificial generativa (Claude, de Anthropic), a partir de los enunciados oficiales y
-de la plantilla de la práctica. Los autores han revisado el código y los resultados.
-
 ## Licencia
 
 Distribuido bajo la licencia MIT. Consulte el fichero [LICENSE](LICENSE).
+
+---
+
+Para la elaboración del código se han usado asistentes de programación que utilizan inteligencia artificial.
