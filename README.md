@@ -14,7 +14,7 @@
 ## Qué práctica resuelve
 
 Este repositorio contiene la **solución de referencia** de la **Práctica 1 de la convocatoria extraordinaria** de la asignatura
-*Algoritmos de Búsqueda II* (curso 2026-27): **"Trabajo Coordinado entre Humanos"**. El enunciado pide metaheurísticas del **Bloque II - Algoritmos trayectoriales**, con al menos una técnica de construcción de soluciones iniciales y una técnica de búsqueda; aquí se resuelve con **Iterated Greedy** (algoritmo 1, obligatorio) y **recocido simulado** (algoritmo 2, opcional).
+*Algoritmos de Búsqueda II* (curso 2026-27): **"Trabajo Coordinado entre Humanos"**. El enunciado pide metaheurísticas del **Bloque II - Búsqueda basada en trayectorias**, con al menos una técnica de construcción de soluciones iniciales y una técnica de búsqueda; aquí se resuelve con **Iterated Greedy** (algoritmo 1, obligatorio) y **recocido simulado** (algoritmo 2, opcional).
 
 El proyecto parte de la plantilla que se entregó al estudiantado
 (`Algoritmos-de-busqueda-II/2026-ABIIPractica2Template`, Java 21 + Maven) y respeta todas sus reglas: las
