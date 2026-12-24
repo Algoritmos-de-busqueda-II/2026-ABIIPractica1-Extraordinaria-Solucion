@@ -147,7 +147,7 @@ el fichero `Comparacion-defensa.xlsx`). La desviación se calcula como (valor �
 | instancia27.txt | 50 | 10 | 3386 | 3114 | -8.03 | 2.50 | 3114 | -8.03 | 2.50 |
 | instancia29.txt | 75 | 20 | 5673 | 5001 | -11.85 | 7.50 | 5029 | -11.35 | 7.50 |
 
-Los dos algoritmos igualan la referencia en las tres instancias pequeñas de Carlier (que ya es el óptimo) y la mejoran en todas las demás, en unos 22 s en total para las 12 instancias.
+Los dos algoritmos igualan la referencia en las tres instancias pequeñas de Carlier (que ya es el óptimo) y la mejoran en todas las demás, en unos 23,5 s cada uno para las 12 instancias.
 Los ficheros `results/*.csv` siguen el formato de entrega del enunciado (cabecera
 `Nombre;Apellidos;DNI;Metaheurística` y una línea `instancia;valor;tiempo (s);solución` por
 instancia). Los ficheros `Comparacion.xlsx` (con otras instancias, las de evaluación) y `Comparacion-defensa.xlsx` (con las instancias incluidas en el repositorio) de la plantilla se conservan sin rellenar.
