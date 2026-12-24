@@ -16,8 +16,23 @@ public class Evaluator {
      * @return Valor de la función objetivo.
      */
     public static int evaluate(Solution solution, Instance instance) {
-        // TODO: Implementar el cálculo de la función objetivo.
-        throw new UnsupportedOperationException("Método no implementado aún.");
+        // Se aplica la recurrencia del enunciado:
+        //   C[i][0] = C[i-1][0] + p[i][0]                         (primer humano)
+        //   C[i][j] = max(C[i-1][j], C[i][j-1]) + p[i][j]          (resto de humanos)
+        // Basta con guardar una fila: completion[j] contiene C[i-1][j] antes de actualizarla
+        // y C[i][j] después; completion[j-1] ya contiene C[i][j-1].
+        int[] sequence = solution.sequence();
+        int m = instance.getNumberOfHumans();
+        int[] completion = new int[m];
+        for (int totem : sequence) {
+            completion[0] += instance.getProcessingTime(totem, 0);
+            for (int j = 1; j < m; j++) {
+                completion[j] = Math.max(completion[j], completion[j - 1])
+                        + instance.getProcessingTime(totem, j);
+            }
+        }
+        // Cmax: instante en que el último humano termina el último tótem.
+        return m == 0 ? 0 : completion[m - 1];
     }
 
     /**
